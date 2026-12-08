@@ -2,6 +2,7 @@
 """Entry for the make.fun "One Packet, One Genius Upgrade" competition.
 
 Writes the entry sentence to /output/entry.txt.
+For the dashi-tare technique, steep kombu and bonito to make an unsalted stock, strain it, and use the reserved sachet as the concentrated seasoning base.
 """
 
 import os
@@ -17,7 +18,7 @@ def main():
     output_path = output_dir / "entry.txt"
     output_path.write_text(ENTRY + "\n", encoding="utf-8")
 
-    print(ENTRY)
+    print(f"Entry: {ENTRY}")
     print(f"Character count: {len(ENTRY)}")
 
 
